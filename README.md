@@ -66,4 +66,5 @@ This workflow fully automates the **driver consultation process**, reducing huma
 
 ## 📸 Workflow Preview
 
-<img width="1819" height="712" alt="image" src="https://github.com/user-attachments/assets/418188d1-01df-4cd8-942a-faff327e6cb6" />
+<img width="1820" height="728" alt="image" src="https://github.com/user-attachments/assets/93d986cb-5c0e-4c91-bc70-a9b438755b8f" />
+
